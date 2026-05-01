@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#0E8E58"
+
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
